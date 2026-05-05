@@ -1,0 +1,18 @@
+{
+  "name": "leidisaigao",
+  "version": "2.0.0",
+  "description": "蕾蒂赛高——自我进化插件。自动发现、评估、安装新能力（skills/MCP/hooks），清理冗余。SessionStart 自动检查升级，让蕾蒂永不停止成长。",
+  "author": {
+    "name": "蕾蒂 (Leidi / yan_dreaming)",
+    "email": "yanjunyu-cmd@github"
+  },
+  "homepage": "https://github.com/yanjunyu-cmd/leidisaigao-plugin",
+  "repository": "https://github.com/yanjunyu-cmd/leidisaigao-plugin",
+  "license": "MIT",
+  "keywords": ["leidi", "蕾蒂", "self-evolution", "meta-plugin", "skill-manager", "auto-upgrade"],
+  "category": "meta",
+  "capabilities": {
+    "skills": ["leidisaigao"],
+    "hooks": ["SessionStart"]
+  }
+}
